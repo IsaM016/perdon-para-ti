@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: radial-gradient(#fff1f2, #ffe4e6);
+    font-family: Arial, sans-serif;
+}
+
+.mensaje {
+    position: absolute;
+    width: 100%;
+    top: 40%;
+    text-align: center;
+    font-size: 28px;
+    color: #9f1239;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 1.5s;
+    padding: 0 20px;
+    white-space: pre-line;
+}
+
+.visible {
+    opacity: 1;
+}
+
+.corazon {
+    position: fixed;   /* 👈 CLAVE */
+    font-size: 24px;
+    color: #fb7185;
+    animation: flotar linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+
+@keyframes flotar {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+
+.gif {
+    display: block;
+    margin: 60px auto 20px;
+    width: 180px;
+    opacity: 0.95;
+}
+
+.botones {
+    position: absolute;
+    top: 55%;              /* debajo del mensaje */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    z-index: 2;
+}
+
+.botones button {
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btn-si {
+    background-color: #22c55e;
+    color: white;
+}
+
+#btn-no {
+    background-color: #ef4444;
+    color: white;
+}
+
+
+/* Modal error */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 6;
+}
+
+.modal-contenido {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.modal-contenido button {
+    margin-top: 15px;
+    padding: 8px 20px;
+}
+
+.pantalla {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 228, 230, 0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.pantalla-contenido {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 400px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: aparecer 1s ease;
+}
+
+.gif-final {
+    width: 180px;
+    margin-bottom: 15px;
+}
+
+.pantalla-contenido h2 {
+    color: #9f1239;
+    margin-bottom: 10px;
+}
+
+.pantalla-contenido p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.5;
+}
+
+.cerrar {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #9f1239;
+}
+
+.cerrar:hover {
+    transform: scale(1.2);
+}
+

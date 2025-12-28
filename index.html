@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para ti ❤️</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <img
+            class="gif"
+            src="assets/sorry.gif"
+            alt="Te mando un abrazo"
+    >
+
+    <div id="texto" class="mensaje"></div>
+
+    <div class="botones">
+        <button id="btn-si">Sí</button>
+        <button id="btn-no">No</button>
+    </div>
+
+    <!-- Modal error (cuando dice NO) -->
+    <div id="modal-error" class="modal">
+        <div class="modal-contenido">
+            <p>💔 Error inesperado<br>Intenta otra vez</p>
+            <button id="cerrar-modal">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- Pantalla bonita cuando dice SÍ -->
+    <div id="pantalla-si" class="pantalla">
+        <div class="pantalla-contenido">
+            <button id="cerrar-pantalla" class="cerrar">✕</button>
+
+            <img
+                    src="assets/gracias.gif"
+                    alt="Abrazo"
+                    class="gif-final"
+            >
+            <h2>Gracias por decir que sí 🤍</h2>
+            <p>
+                Sé que me equivoqué.<br>
+                Prometo tratar de mejorar. <br>Eres un tesoro para mi .<br>
+                 Te amo hasta el infinito y más allá.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
